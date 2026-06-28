@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# HuggingFace cache (large model files — don't commit)
+~/.cache/huggingface/
+
+# Data files (commit structure, not data)
+data/raw/*.xlsx
+data/raw/*.csv
+data/tokenized/*.json
+
+# OS
+.DS_Store
+Thumbs.db
