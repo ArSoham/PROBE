@@ -56,6 +56,22 @@ pip install -r requirements.txt
 
 The repository also includes an environment file for reference. However, the primary dependency list is maintained in requirements.txt.
 
+## Why the Shell Script Is Used
+
+The file [run_pipeline.sh](run_pipeline.sh) is a convenience script that runs the project workflow with a single command. It is useful because it avoids repeating long terminal commands and helps make the process easier to reproduce. On Windows, this script can be run through Git Bash, WSL, or by executing the same commands manually in the terminal.
+
+## Data Files and Dataset Placement
+
+For this project, data should be organized in the following order:
+
+1. Place the original dataset in [data/raw](data/raw).
+2. If you create train, validation, or test splits, place them in [data/splits](data/splits).
+3. After tokenization or preprocessing, store the generated files in [data/tokenized](data/tokenized).
+
+In simple terms, start with the raw data first, then create or store tokenized outputs. This is the preferred workflow for the repository.
+
+Large data files are usually not pushed to GitHub by default. This repository already contains rules in [.gitignore](.gitignore) that exclude common dataset and tokenized file patterns, which is why some files may not appear on GitHub even if they exist locally. If you want to share large datasets, use Git LFS, a cloud storage service, or include a download link in the documentation.
+
 ## Configuration
 
 After cloning the repository, configure the project as follows:
